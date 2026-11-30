@@ -72,6 +72,13 @@
       "groupName": "tool versions"
     },
     {
+      "description": "Dockerfile frontend (# syntax=): it only parses and lints, so a full build + test on CI proves a minor/patch bump",
+      "matchManagers": ["dockerfile"],
+      "matchPackageNames": ["docker/dockerfile"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
       "matchManagers": ["github-actions"],
       "groupName": "github-actions"
     },
