@@ -48,7 +48,7 @@ jobs:
           driver-opts: image=${{ env.BUILDKIT_IMAGE }}
           cache-binary: false
       # Host tools from mise.toml, verified against the checksums in mise.lock (--locked).
-      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           install_args: shellcheck
       - name: hadolint, shellcheck, BuildKit checks
@@ -95,7 +95,7 @@ jobs:
           version: ${{ env.BUILDX_VERSION }}
           driver-opts: image=${{ env.BUILDKIT_IMAGE }}
           cache-binary: false
-      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           install_args: container-structure-test
       - name: build
