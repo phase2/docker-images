@@ -40,10 +40,10 @@ EOF
 # nvm is pinned by tag and commit (it publishes no checksum file). `nvm install` verifies
 # every Node.js tarball against nodejs.org's SHASUMS256.txt.
 # renovate-digest: datasource=github-tags depName=nvm-sh/nvm
-ARG NVM_VERSION=v0.41.0
-ARG NVM_COMMIT=4e8758a801eea9479b32a904f31093e410ddaba4
+ARG NVM_VERSION=v0.42.0
+ARG NVM_COMMIT=2c3c81460220c3164d991cfcd68f130dc85e25e2
 # renovate: datasource=node-version depName=node versioning=node
-ARG NODE_VERSION=24.22.3
+ARG NODE_VERSION=24.24.0
 # renovate: datasource=npm depName=yarn
 ARG YARN_VERSION=1.22.22
 
